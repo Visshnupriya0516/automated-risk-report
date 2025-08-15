@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly
+openpyxl
+xlsxwriter
+reportlab
+fpdf
+yfinance
+requests
+pyyaml
