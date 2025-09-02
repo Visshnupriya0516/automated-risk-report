@@ -1,0 +1,21 @@
+# config/config.yaml
+date_range:
+  start: "2024-01-01"
+  end: "2024-12-31"
+
+paths:
+  raw: "data/raw/"
+  processed: "data/processed/"
+  reports_excel: "reports/excel/"
+  reports_pdf: "reports/pdf/"
+
+data:
+  max_tickers: 5   # set None or remove for ALL tickers; keep small while testing
+report:
+  prepared_by: "Risk Analyst"
+visualization:
+  dpi: 300
+  format: "png"
+
+logging:
+  level: "INFO"   # DEBUG / INFO / WARNING / ERROR
